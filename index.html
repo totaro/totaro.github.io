@@ -130,6 +130,58 @@
             New! Check
             out my latest work!</h2>
           <div class="px-4">
+
+
+            <label class="flex gap-x-3 py-3 flex-row">
+              <input type="checkbox" checked
+                class="h-5 w-5 rounded border-[#dce0e5] border-2 bg-transparent text-[#1773cf] checked:bg-[#1773cf] checked:border-[#1773cf] checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 focus:border-[#dce0e5] focus:outline-none" />
+              <p class="text-[#111418] text-base font-normal leading-normal"><b>Case Study: ExpoOps9 - Real-Time Exhibition Build & AI Floor Plan Tracker</b><br><br>
+
+                <b>Project Overview</b><br><br>
+                Large-scale exhibition and trade show builds involve coordinating dozens of interdependent crews—surveyors, overhead riggers, electricians, carpet installers, booth builders, lighting techs, and furniture teams—across multiple halls under tight deadlines. Traditional paper floor plans and scattered chat messages quickly break down when site conditions change minute by minute.<br><br>
+
+                Drawing on 20+ years of web development and UX/UI experience combined with over 3 years of firsthand work on the exhibition floor installing carpets and building booths, I conceptualized, architected, and delivered <b>ExpoOps9</b> in <b>just two days</b> using an <b>AI-Assisted Software Development</b> workflow. The platform converts static hall drawings into an interactive digital twin using multimodal AI and coordinates progress across <b>9 operational roles</b>.<br><br>
+
+                <b>Role & Core Strengths Demonstrated</b><br><br>
+                Rather than focusing on manual boilerplate coding, this project highlights where human engineering creates the highest leverage in the AI era:<br><br>
+                -  <b>Product Sense & Ideation:</b> Identifying a genuine operational bottleneck from firsthand field experience and translating unwritten construction rules into software requirements.<br>
+                - <b>System Architecture & UX/UI:</b> Designing a scalable 3-tier cloud hierarchy (<b>Exhibition Events → Halls → Booths</b>) with a zero-overflow, mobile-first interface built for one-handed use on the show floor.<br>
+                - <b>Prompt & AI Engineering:</b> Orchestrating specialized AI tools—partnering with <b>Google Gemini (AI Assistant)</b> for architectural planning, structured prompt engineering, and test/audit checklists, while driving <b>Google AI Studio</b> for rapid iterative code generation.<br><br>
+
+
+                <b>Tech Stack & Tools</b><br><br>
+                React 19, TypeScript, Vite, Tailwind CSS, Google Gemini (AI Assistant & Multimodal Vision API), Google AI Studio, Supabase (PostgreSQL, Realtime, Storage), Vercel Serverless Functions.<br><br>
+
+
+                <b>Agile AI-Orchestrated Development Process (Idea to Production in 2 Days)</b><br><br>
+                Instead of attempting a monolithic one-shot prompt, I managed the build through disciplined <b>Agile sprints</b>:<br><br>
+                1. <b>Sprint 1-2 (AI Vision & Interactive Editor):</b> Solved the <i>"OCR Label Trap"</i> using few-shot visual reference grounding and negative prompt constraints to extract 390+ real booths across Halls A, C, and E, paired with an SVG bounding-box editor.<br>
+                2. <b>Sprint 3-5 (Domain Workflow, Security & Multi-Crew Logic):</b> Implemented the 9-role state machine (measurement gate, rubber-band truss clearing, <i>"Work Alongside Trusses"</i> supervisor override, <i>"Built - Graphics Pending"</i> partial state, 20+ crew booth claiming, and PIN-protected Admin vs. public Read-Only Demo mode).<br>
+                3. <b>Sprint 6-7 (Cloud Realtime & Multi-Event Scale):</b> Integrated Supabase PostgreSQL, Realtime WebSockets, and Storage buckets, expanding the model to support multiple concurrent exhibition events.<br>
+                4. <b>Final Sprint (Code Cleanup, Security Audit & Deployment):</b> Conducted a systematic pre-deployment audit—removing development PIN fallbacks, replacing raw PIN storage with signed 12-hour Bearer session tokens, optimizing mobile viewports, and isolating Vercel Serverless functions.<br><br>
+
+                <b>Business & Technical Outcomes</b><br><br> 
+                - <b>48-Hour Concept-to-Cloud Velocity:</b> Delivered a full-stack, multi-tenant production application with live WebSocket synchronization in two days.<br>
+                - <b>Production-Ready Multi-Hall Demo:</b> Live cloud deployment running real multi-hall floor plans with instant cross-device synchronization and zero-overflow smartphone ergonomics.<br>
+                - <b>Safe Public Exploration:</b> Stakeholders and recruiters can inspect full supervisor analytics in Read-Only Demo mode or test worker workflows without exposing admin controls or API keys.<br>
+                - <b>Human-in-the-Loop Quality:</b> Proves that combining strong product intuition, UX clarity, and rigorous sprint-by-sprint testing with modern AI engineering produces reliable, production-grade software at unprecedented speed.<br>
+                - <b>Domain Expertise in Action:</b> Demonstrates how combining firsthand operational knowledge with modern full-stack and AI engineering turns an abstract concept into a genuinely usable field tool.
+
+                
+                
+                <br><br>
+
+                Click the links to try the live interactive demo or explore the code on GitHub!<br><br>
+                  <a
+                  href="https://expo-ops-nine.vercel.app/" id="link" target=”_blank”
+                  alt="ExpoOps9 - Real-Time Exhibition Build & AI Floor Plan Tracker"> ExpoOps9 - Real-Time Exhibition Build & AI Floor Plan Tracker <i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <br><a href="https://github.com/totaro/expo-ops" id="link" target=”_blank”
+                  alt="ExpoOps9 - Real-Time Exhibition Build & AI Floor Plan Tracker GitHub Repo"> (Repo) <i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+            </label>
+
+
              <label class="flex gap-x-3 py-3 flex-row">
               <input type="checkbox" checked
                 class="h-5 w-5 rounded border-[#dce0e5] border-2 bg-transparent text-[#1773cf] checked:bg-[#1773cf] checked:border-[#1773cf] checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 focus:border-[#dce0e5] focus:outline-none" />
@@ -167,7 +219,7 @@
                 Click the link to read the full comparative write-up and see the data logs on my repository on GitHub!
 
                 <br><br><a href="https://github.com/totaro/agentic-codex-vs-traditional-pandas" id="link" target=”_blank”
-                  alt="Artemis II Mission"> Agentic Codex vs. Traditional Pandas <i
+                  alt="Agentic Codex vs. Traditional Pandas"> Agentic Codex vs. Traditional Pandas <i
                     class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
             </label>
             <label class="flex gap-x-3 py-3 flex-row">
