@@ -1,6 +1,16 @@
 html {scroll-behavior: smooth;}
 
 
+.about-avatar {
+  float: left;
+  width: clamp(105px, 22vw, 175px);
+  /* aspect-ratio: 1 / 1; */
+  object-fit: cover;
+  border-radius: 10px;
+  object-position: center 20%;
+  margin: 0.25rem 1.25rem 0.75rem 0;
+}
+
 #link{
     /* text-decoration: none; */
     color: #107ce7;
